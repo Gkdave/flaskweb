@@ -1,0 +1,21 @@
+
+
+create virtualenv .dave_env
+activate
+.dave_env\sc
+pip install flask 
+
+pip freeze > requirements.txt
+pip install -r requirements.txt
+
+flask run --debug
+
+flask --app hello run 
+hello3
+redirect_endpoint
+
+pip install pandas 
+
+upload file from postf.html and url_for {{ 'file_upload' }}
+
+pip install request, make_response 

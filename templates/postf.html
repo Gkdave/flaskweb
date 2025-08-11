@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+
+{% block title %}
+    PostAction
+{% endblock title %}
+    
+
+{% block content %}
+
+<a href="#" class="btn btn-danger"> BOOTSTRAP </a>
+<br><br> 
+
+<h1> hello flask post and files</h1>
+
+    <a class="btn btn-primary">Hello Flask</a>
+    <form class='special' method="POST" action="{{url_for('postf')}}" >
+        <input type="text" name="username" placeholder="Enter your name"><br>
+        <input type="password" name="password" placeholder="Enter password"><br>
+        <input type="submit" value="Login"><br>
+    </form> 
+    <h2>file Upload</h2>
+    <form method="POST" action="{{ url_for('file_upload')}}" enctype='multipart/form-data'>
+        <input type="file" name='file' accept="application/vnd.openxmlformats-officedocument.spreedsheetml.sheet,application/vnd.ms-excel,text=plain, required='required'">
+        <input type="submit" value="Upload File"> 
+    </form> 
+    <img src="/img/twitter.png" alt="image" height="100px">
+    <script src="/js/script.js"></script>
+{% endblock content %}
+    
